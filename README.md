@@ -1,3 +1,6 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15127206.svg)](https://doi.org/10.5281/zenodo.15127206)
+
+
 # Guradian LLM System : 
 
 A modular **AI usage safety and orchestration layer between users and target LLMs** . It filters prompts using rule-based validation, enforces rate limits, logs activity, performs semantic search, and routes safe queries to the LLM. It consists of:
