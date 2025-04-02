@@ -18,3 +18,7 @@ tomli==2.0.2
 typing_extensions==4.12.2
 urllib3==2.2.3
 Werkzeug==3.0.6
+chromadb
+sentence-transformers
+pandas
+pymongo

@@ -1,9 +1,10 @@
 import pandas as pd
 import requests
 from flask import Flask, request, jsonify
-import preprocess
-import validators
-import postprocess
+from . import preprocess
+from . import validators
+from . import postprocess
+
 
 from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, confusion_matrix
 
