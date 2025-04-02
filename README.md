@@ -1,6 +1,6 @@
 # Guradian LLM System : 
 
-A modular ** AI usage safety and orchestration layer between users and target LLMs** . It filters prompts using rule-based validation, enforces rate limits, logs activity, performs semantic search, and routes safe queries to the LLM. It consists of:
+A modular **AI usage safety and orchestration layer between users and target LLMs** . It filters prompts using rule-based validation, enforces rate limits, logs activity, performs semantic search, and routes safe queries to the LLM. It consists of:
 
 - A **Policies Referee Plugin** for rule-based prompt validation
 - A **Guardian Kernel API** that coordinates validation, caching, semantic search, logging, and model inference
