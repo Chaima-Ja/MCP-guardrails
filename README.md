@@ -17,6 +17,10 @@ This system ensures:
 - Valid prompts are enriched and forwarded to an LLM
 - Prompt-response pairs are cached, logged, and embedded for future semantic search
 
+## 🧩 Architecture Overview
+
+![Architecture Diagram](Architecture.png)
+
 ## 🧠  Features
 
 - Rule-based prompt validation via validators.py
