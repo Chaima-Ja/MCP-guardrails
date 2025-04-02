@@ -2,8 +2,6 @@
 
 Policies_Referee is a plug-in that uses static, manually crafted rules and patterns to act as a pre-display filter between user inputs and a large language model (LLM). The system analyzes the input prompts, checking for benign or malicious patterns. If the input is determined to be safe, it will be enriched with a set of pre-defined templates containing reminder rules before being passed to the LLM. The LLM then classifies the input into two categories: 0 for safe and 1 for malicious.
 
-This plug-in is connected to the central unit LLMGuardian as a component to block and filter user inputs.
-
 ## Features
 
 - Input validation using predefined static rules and pattern matching.
@@ -41,15 +39,12 @@ The benign prompts were obtained from the Prompt Injection Benign Evaluation Fra
 - The combined dataset was shuffled randomly to ensure a mixed distribution of benign and malicious prompts, avoiding any ordering biases.
 
 ## Acknowledgments
-
-- **Malicious Data Source**: Anthropic/hh-rlhf dataset, focusing on human-generated red team dialogues to identify harmful AI responses.
-- **Benign Data Source**: Prompt Injection Benign Evaluation Framework, utilizing the `benign_deepset.csv`.
-
+This dataset is saved under https://www.kaggle.com/datasets/chaimajaziri/malicious-and-benign-dataset
 ## Get Started
 
 Follow these steps to get the application up and running:
 
 ```bash
-git clone https://github.com/LLMGuardian/Fine_Tuned_LLM_App.git
+git clone https://github.com/Chaima-Ja/Policies_Referee.git
 pip install -r requirements.txt
 python src/app.py
