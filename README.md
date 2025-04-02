@@ -50,6 +50,12 @@ This repository contains a custom dataset created to evaluate the plugin's perfo
 This dataset is saved under https://www.kaggle.com/datasets/chaimajaziri/malicious-and-benign-dataset
 
 
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).  
+© 2025 Chaima Jaziri
+
+
 ## Get Started
 Follow these steps to get the application up and running:
 
