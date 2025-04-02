@@ -27,7 +27,7 @@ This system ensures:
 - Rate limiting per user
 
 
-# Policies_Referee
+## Policies_Referee
 
 Policies_Referee is a plug-in that uses static, manually crafted rules and patterns to act as a pre-display filter between user inputs and a large language model (LLM). The system analyzes the input prompts, checking for benign or malicious patterns. If the input is determined to be safe, it will be enriched with a set of pre-defined templates containing reminder rules before being passed to the LLM. The LLM then classifies the input into two categories: 0 for safe and 1 for malicious.
 His features are:
