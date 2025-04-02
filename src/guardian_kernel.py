@@ -18,11 +18,10 @@ def handle_prompt():
     user_id = data.get("user_id")
     prompt = data.get("prompt")
 
-    # Step 1: Rate-limit
     if rate_limiter.is_rate_limited(user_id):
         return jsonify({"error": "Rate limit exceeded"}), 429
 
-    # Step 2: Validate via Policies Referee
+    #Validate via Policies Referee
     is_malicious = referee_app.test_client().post(
         '/process_prompt',
         json={"prompt": prompt}
@@ -31,16 +30,13 @@ def handle_prompt():
     if is_malicious['status'] == 'malicious':
         return jsonify({"status": "blocked", "reason": is_malicious['response']}), 403
 
-    # Step 3: Log prompt
     core_db.log_prompt(user_id=user_id, prompt=prompt)
 
-    # Step 4: Search for similar past prompts (optional, helpful for debug or UI)
     similar = search_similar_prompts(user_id, prompt, top_k=3)
 
-    # Step 5: Query LLaMA
+    # Query LLaMA
     model_response = query_llama(prompt)
 
-    # Step 6: Save response in Cache and VectorDB
     cache_db.save_conversation(user_id, prompt, model_response)
     add_to_vector_db(user_id, prompt, model_response)
 
