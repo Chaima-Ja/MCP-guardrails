@@ -1,7 +1,7 @@
 import redis
 import time
 
-r = redis.Redis(host='localhost', port=6379, db=2)
+r = redis.Redis(host='', port=, db=2)
 RATE_LIMIT_SECONDS = 5
 
 

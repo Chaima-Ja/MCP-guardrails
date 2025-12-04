@@ -2,3 +2,36 @@ venv/
 __pycache__/
 *.pyc
 .DS_Store
+
+# Private implementation files (keep local, don't commit)
+*.private
+mcp_guardrails_server.py.private
+src/mcp_guardrails/mcp_guardrails_server.py.private
+src/llm/jailbreak_detector.py.private
+
+# Configuration files
+*.config.json
+*_config.json
+claude_desktop_config.json
+
+# Database files
+*.db
+chroma_db/
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

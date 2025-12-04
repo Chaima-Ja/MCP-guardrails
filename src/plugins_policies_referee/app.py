@@ -12,7 +12,7 @@ dataset = pd.read_csv('mixed_data.csv')
 
 app = Flask(__name__)
 
-MODEL_API_URL = "http://localhost:11434/api/generate"
+MODEL_API_URL = ""
 
 #Send the prompt to the model API
 def send_to_llama_3_1(prompt):

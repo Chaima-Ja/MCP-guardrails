@@ -22,3 +22,9 @@ chromadb
 sentence-transformers
 pandas
 pymongo
+redis
+transformers
+torch
+accelerate
+bitsandbytes
+huggingface_hub

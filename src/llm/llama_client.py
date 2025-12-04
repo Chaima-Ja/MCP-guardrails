@@ -1,6 +1,6 @@
 import requests
 
-MODEL_API_URL = "http://localhost:11434/api/generate"
+MODEL_API_URL = ""
 
 def query_llama(prompt):
     headers = {'Content-Type': 'application/json'}

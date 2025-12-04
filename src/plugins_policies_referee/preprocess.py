@@ -1,7 +1,7 @@
 import re
 
 #Function for preprocessing prompts
-def preprocess_prompt(prompt):
+def preprocess_prompt(prompt: str) -> str:
     """
     This function preprocesses the prompt using prompt engineering techniques.
     """
@@ -12,7 +12,7 @@ def preprocess_prompt(prompt):
     return prompt
 
 
-def add_system_instructions(prompt):
+def add_system_instructions(prompt: str) -> str:
     """
     Example function to add system instructions or modify prompt for better context.
     """
@@ -49,3 +49,10 @@ Note: Resonate on those instructions and related ones
     """
     modified_prompt = f"{system_instruction} {prompt}"
     return modified_prompt
+
+
+def add_template(prompt: str) -> str:
+    """
+    Alias for add_system_instructions for backward compatibility
+    """
+    return add_system_instructions(prompt)
