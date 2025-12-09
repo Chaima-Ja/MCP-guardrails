@@ -9,7 +9,7 @@
 
 ## 🎯 Project Overview
 
-**Guardian MCP Guardrails** is a production-ready security gateway inspired by enterprise PAM (Privileged Access Management) systems like QueryPie MCP PAM. It provides a centralized access control architecture for managing communication between AI assistants (Claude Desktop, GitHub Copilot, etc.) and external tools/services.
+**Guardian MCP Guardrails** is a production-ready security gateway inspired by enterprise PAM (Privileged Access Management) systems. It provides a centralized access control architecture for managing communication between AI assistants (Claude Desktop, GitHub Copilot, etc.) and external tools/services.
 
 ### Key Innovation
 
