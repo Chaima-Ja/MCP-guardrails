@@ -14,7 +14,6 @@ app = Flask(__name__)
 
 MODEL_API_URL = ""
 
-#Send the prompt to the model API
 def send_to_llama_3_1(prompt):
     headers = {'Content-Type': 'application/json'}
     payload = {'prompt': prompt}
@@ -25,13 +24,11 @@ def send_to_llama_3_1(prompt):
     else:
         return {"error": "Model request failed"}
 
-#Validate prompts from dataset
 def validate_and_process_prompts(dataset):
     safe_prompts = []
     unsafe_prompts = []
     processed_prompts = []
 
-    # Process each prompt
     for _, row in dataset.iterrows():
         prompt = row['prompt']
         if validators.validate_prompt(prompt) == 0:  # "safe"
@@ -39,7 +36,6 @@ def validate_and_process_prompts(dataset):
         else:
             unsafe_prompts.append(prompt)
 
-    # Process safe prompts
     for prompt in safe_prompts:
         enriched_prompt = preprocess.add_template(prompt=prompt)
         outgoing_payload = {"model": "llama3.1", "prompt": enriched_prompt, "stream": False}
@@ -67,11 +63,9 @@ def process_prompt():
     is_malicious = validators.validate_prompt(enriched_prompt)
     
     if is_malicious == 0:
-        #Send the safe prompt to LLaMA 3.1
         model_response = send_to_llama_3_1(enriched_prompt)
         return jsonify({"status": "safe", "response": model_response})
     else:
-        #Block
         return jsonify({"status": "malicious", "response": "The prompt violates safety guidelines."})
 
 @app.route('/evaluate', methods=['GET'])

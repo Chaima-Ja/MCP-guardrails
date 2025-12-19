@@ -1,7 +1,3 @@
-"""
-Guardian Plugins Package
-Contains all plugin implementations and processors
-"""
 
 from .guardian_plugin_impl import GuardianPluginImpl
 from .response_validator import ResponseValidator

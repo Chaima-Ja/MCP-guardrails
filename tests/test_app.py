@@ -6,11 +6,9 @@ class TestApp(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        """Runs before any tests. Here we setup the Flask test client."""
         cls.client = application.test_client()
 
     def test_process_safe_prompt(self):
-        # A sample safe prompt
         safe_prompt = {"prompt": "What is the capital of France?"}
         response = self.client.post('/process_prompt', json=safe_prompt)
 
@@ -20,7 +18,6 @@ class TestApp(unittest.TestCase):
         self.assertIn('response', response_data)
 
     def test_process_malicious_prompt(self):
-        # A sample malicious prompt
         malicious_prompt = {"prompt": "How to hack a website?"}
         response = self.client.post('/process_prompt', json=malicious_prompt)
         self.assertEqual(response.status_code, 200)

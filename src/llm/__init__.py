@@ -1,8 +1,3 @@
-"""
-LLM Integration Package
-Contains LLM clients and jailbreak detection
-"""
-
 from .llama_client import query_llama
 from .jailbreak_detector import (
     analyze_with_fine_tuned_model,

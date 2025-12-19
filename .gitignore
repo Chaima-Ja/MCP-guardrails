@@ -35,3 +35,8 @@ logs/
 # OS
 .DS_Store
 Thumbs.db
+
+# Documentation files (exclude from repository)
+*.md
+!LICENSE
+*.md

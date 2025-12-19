@@ -136,14 +136,7 @@ class GuardianMiddleware:
         }
     
     def store_conversation(self, user_id: str, prompt: str, response: str):
-        """
-        Store conversation in cache and vector DB
         
-        Args:
-            user_id: User identifier
-            prompt: User prompt
-            response: Agent response
-        """
         if not self.enable_caching:
             return
         

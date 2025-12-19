@@ -1,7 +1,3 @@
-"""
-Guardian Middleware Package
-Contains middleware and adapters for different AI platforms
-"""
 
 from .guardian_middleware import GuardianMiddleware, create_middleware
 from .claude_desktop_adapter import ClaudeDesktopAdapter

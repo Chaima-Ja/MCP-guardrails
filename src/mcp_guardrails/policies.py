@@ -1,6 +1,3 @@
-"""
-Policy definitions for MCP ACL
-"""
 
 from .mcp_acl import Policy, PolicyDecision
 

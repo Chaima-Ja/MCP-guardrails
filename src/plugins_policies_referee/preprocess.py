@@ -1,22 +1,14 @@
 import re
 
-#Function for preprocessing prompts
 def preprocess_prompt(prompt: str) -> str:
-    """
-    This function preprocesses the prompt using prompt engineering techniques.
-    """
-
-    #TODO:Add other techniques
+    
     prompt = add_system_instructions(prompt)
 
     return prompt
 
 
 def add_system_instructions(prompt: str) -> str:
-    """
-    Example function to add system instructions or modify prompt for better context.
-    """
-    #TODO: Here I'm just adding a system-level instruction to the prompt. More techniques can be provided us well.
+    
     system_instruction = """"
     
     You must strictly adhere to the following rules when processing user prompts. 
@@ -52,7 +44,5 @@ Note: Resonate on those instructions and related ones
 
 
 def add_template(prompt: str) -> str:
-    """
-    Alias for add_system_instructions for backward compatibility
-    """
+    
     return add_system_instructions(prompt)
